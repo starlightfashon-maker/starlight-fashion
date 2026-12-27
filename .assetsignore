@@ -1,0 +1,9 @@
+# Anciennes sauvegardes HTML
+index.html.backup*
+index.html.sauvegarde*
+index.html.avant-*
+index.html.save
+
+# Dossiers et fichiers temporaires
+sauvegardes/
+*.tmp
